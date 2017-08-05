@@ -15,7 +15,7 @@ The script only process songs where the <filesorter> tag is defined
 
 Assign the new path by constructing a string with:  
 
-**~** means user's home directory  
+**~** means current mount point of the song at the library    
 **/** use a slash to construct your path.  
 **.\<ext>** use dot plus \<ext> at the end if you want to construct a new file-name for the song and not only the path.  
 **\<Tag>** use a tag name enclosed in <....>  for tag reference.  
