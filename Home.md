@@ -23,7 +23,7 @@ Assign the new path by constructing a string with:
 
 
 ### Some Examples  
-~/Music/\<artist>/[\<album>]/[\<cd> - ][\<track> - ][\<artist> - ]\<title>.\<ext>  
+~/Music/\<artist>/[\<album>/][\<cd> - ][\<track> - ][\<artist> - ]\<title>.\<ext>  
 ~/Music/\<genre>/\<album>/  
 ~/Various/\<genre>/[\<artist> - ]\<title>.\<ext>  
 
