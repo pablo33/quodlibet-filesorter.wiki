@@ -8,7 +8,8 @@ It also will  move folders or another files that remains alongside the song file
 
 ## Behaviour
 The script only process songs where the <filesorter> tag is defined.  
-You can add this tag to your collection using Quodlibet software. Remember the tag is a custom tag called **filegroupping** and you need to create them using Quodlibet.
+You can add this tag to your collection using Quodlibet software. Remember the tag is a custom tag called **filegroupping** and you need to create it using Quodlibet.
+
 
 
 ## Assigning a new path:  
@@ -28,3 +29,4 @@ Assign the new path by constructing a string with:
 ~/Compilations/[\<labelid> - ][\<album>/][CD<discnumber> -][\<tracknumber> - ][\<artist> - ]\<title>.\<ext>  
 
 
+More on tag reference at this wiki page: [https://github.com/pablo33/quodlibet-filesorter/wiki/Tag-reference-list](https://github.com/pablo33/quodlibet-filesorter/wiki/Tag-reference-list)
