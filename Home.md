@@ -7,10 +7,11 @@ It also will  move folders or another files that remains alongside the song file
 
 
 ## Behaviour
-The script only process songs where the <filesorter> tag is defined.  
+The script only process songs where the **filegroupping** tag is defined.  
 You can add this tag to your collection using Quodlibet software. Remember the tag is a custom tag called **filegroupping** and you need to create it using Quodlibet.
 
-
+This is an example:  
+![Tagging in a song with Quodlibet](https://github.com/pablo33/quodlibet-filesorter/raw/toeye3d/screenshots/Screenshot%20from%20song%20tagging.png)
 
 ## Assigning a new path:  
 Assign the new path by constructing a string with:  
