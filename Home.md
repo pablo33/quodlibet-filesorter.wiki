@@ -1,7 +1,7 @@
 # Welcome to the quodlibet-filesorter wiki!
 
 This script will reorder your music library according to songs metadata.  
-It will get a expression stored in a custom tag called _filegroupping_ and it will construct the place where the file should get in.  
+It will get a expression stored in a custom tag called _filegroupping_ and it will construct the place where the file should get placed.  
 It also will  move folders or another files that remains alongside the song file, so covers.jpg or videos or info.txt files will be also moved.  
 
 ## Behaviour
