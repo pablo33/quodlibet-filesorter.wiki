@@ -47,5 +47,5 @@ If you want to play and do some test before proceed, you can turn the dummy mode
 ### Making a launcher in ubuntu
 You can make a launcher, just follow the instructions of the **readme.txt at icons folder**.  
 
-### Advise
+### Warning
 Please, be aware that this script do not support the playlist that you could have in Quodlibet. If you move the files, your pointers to the playlists will be broken.  
