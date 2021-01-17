@@ -22,4 +22,4 @@ framedict = {
 "TCMP" : "**compilation**",  
 }  
 
-You can also use **<ext>** as expression to retrieve the file extension. You can also use any custom tag defined in quodlibet.  
+You can also use **.<ext>** at the end as expression to retrieve the file extension and construct your filename. You can also use any custom tag defined in quodlibet.  
