@@ -23,10 +23,10 @@ Assign the new path by constructing a string with:
 
 ### Some Examples  
 ~/Albums/\<artist>/[\<album>/][\<cd> - ][\<track> - ][\<artist> - ]\<title>.\<ext>  
+~/Albums/\<artist>/[\<labelid> - ][\<album>/][CD\<discnumber> -][\<tracknumber> - ]\<title>.\<ext>  
 ~/\<genre>/\<album>/  
 ~/Various/\<genre>/[\<artist> - ]\<title>.\<ext>  
 ~/Compilations/[\<labelid> - ][\<album>/][CD<discnumber> -][\<tracknumber> - ][\<artist> - ]\<title>.\<ext>  
-
 
 More on tag reference at this wiki page: [https://github.com/pablo33/quodlibet-filesorter/wiki/Tag-reference-list](https://github.com/pablo33/quodlibet-filesorter/wiki/Tag-reference-list)
 
@@ -43,3 +43,9 @@ If you want to play and do some test before proceed, you can turn the dummy mode
 
 `dummy = False  # Dummy mode, True means that the software will check items, but will not perform file movements
 `
+
+### Making a launcher in ubuntu
+You can make a launcher, just follow the instructions of the **readme.txt at icons folder**.  
+
+### Advise
+Please, be aware that this script do not support the playlist that you could have in Quodlibet. If you move the files, your pointers to the playlists will be broken.  
