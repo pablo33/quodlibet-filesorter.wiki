@@ -39,10 +39,9 @@ Run the script from the terminal:
 `python3 quodlibet_filesorter.py`  
 
 The script creates a sq-lite3 database and a log file. You can have a look at them.  
-If you want to play and do some test before proceed, you can turn the dummy mode to **True**. Just open the script and change the line. Set it to **True** so no files will be moved and you can run the script safely.  
+If you want to play and do some test before proceed, you can turn the dummy mode. Run the scrip with --dummy option:
 
-`dummy = False  # Dummy mode, True means that the software will check items, but will not perform file movements
-`
+`python3 quodlibet_filesorter.py --dummy`
 
 ### Making a launcher in ubuntu
 You can make a launcher, just follow the instructions of the **readme.txt at icons folder**.  
