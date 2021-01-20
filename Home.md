@@ -44,7 +44,7 @@ If you want to play and do some test before proceed, you can turn the dummy mode
 `python3 quodlibet_filesorter.py --dummy`
 
 ### Making a launcher in ubuntu
-You can make a launcher, just follow the instructions of the **readme.txt at icons folder**.  
+You can make a launcher, just follow the instructions of the **readme.txt at icons folder**.
 
-### Warning
-Please, be aware that this script do not support the playlist that you could have in Quodlibet. If you move the files, your pointers to the playlists will be broken.  
+### Playlist support  
+The script will change the affected entries on the playlists.  
